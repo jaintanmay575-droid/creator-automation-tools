@@ -14,3 +14,14 @@ This project is in its early stage and actively being updated with new tools and
 
 ## Contributing
 Suggestions, ideas, and pull requests are welcome!
+# Creator Automation Tools
+
+Open-source tools, templates, and workflow guides for video editing, graphic design, and AI automation.
+
+## What's Inside
+- **Video Editing:** Premiere Pro presets, reel structures, and editing checklists
+- **Graphic Design:** Poster layout templates and typography notes (Photoshop / Figma / Canva)
+- **AI & Automation:** n8n workflows and useful AI prompts for creators
+
+## How to Use
+Browse the folders, download the templates you need, and adapt them to your own workflow.
